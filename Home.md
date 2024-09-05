@@ -2,13 +2,13 @@ Hardware
 ---
 1. Stock Anycubic i3 Mega LCD
 2. [Cheap USB-UART converter](https://sl.aliexpress.ru/p?key=td6esys)
-3. Printed case and some screws
+3. [Printed case](https://github.com/Ogurezzz/Moonraker-HMI/tree/master/STLs) and some screws
 
 Assembly advice
 ---
 Desolder connector to fit in the case:
 
-![no_connector](https://github.com/Ogurezzz/Moonraker-HMI/blob/master/Pictures/no_connector.jpg?raw=true)
+![no_connector](https://github.com/Ogurezzz/Moonraker-HMI/tree/master/Pictures/no_connector.jpg?raw=true)
 
 Wiring
 - LCD <-> USB-UART
@@ -17,10 +17,10 @@ Wiring
 - RX <-> TX
 - TX <-> RX
 
-![Wiring_photo](https://github.com/Ogurezzz/Moonraker-HMI/blob/master/Pictures/wiring2.jpg?raw=true)
+![Wiring_photo](https://github.com/Ogurezzz/Moonraker-HMI/tree/master/Pictures/wiring2.jpg?raw=true)
 
 Use hot glue to fix all in place
-![hot_glue](https://github.com/Ogurezzz/Moonraker-HMI/blob/master/Pictures/hot_glue.jpg?raw=true)
+![hot_glue](https://github.com/Ogurezzz/Moonraker-HMI/tree/master/Pictures/hot_glue.jpg?raw=true)
 
 Install
 --
