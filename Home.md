@@ -44,14 +44,26 @@ make
 ```
 Restart service after update.
 
-Config file example
+Config file format description is same as [Klipper configuration reference](https://www.klipper3d.org/Config_Reference.html). So that it is possible to cut-and-paste it into a Moonraker-HMI config file.
 ---
 ```
+# The connection section is must set parameters for communication between
+# LCD and moonraker
 [connection]
-#Your printer's address:
-hots: http://192.168.5.12:7125
-#Serial port that appeared on the machine you connect LCD to:
-serial: /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0
+hots:
+#	Your printers IP address
+serial:
+#	Path to LCD UART device
+
+# The preheat section allows you to set custom temperatures for Menu->Tools->Preheat buttons
+[preheat]
+#pla_hotend: 220
+#	Extruder temperature to be set on Preheat PLA LCD button press
+#pla_heatbed: 60
+#	Heatbed temperature to be set on Preheat PLA LCD button press
+#abs_hotend: 240
+#	Extruder temperature to be set on Preheat ABS LCD button press
+#abs_heatbed:100
 ```
 
 Case
