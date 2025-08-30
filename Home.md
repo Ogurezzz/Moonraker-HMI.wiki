@@ -48,9 +48,9 @@ Config file example
 ---
 ```
 [connection]
-#Your printer's address
+#Your printer's address:
 hots: http://192.168.5.12:7125
-#Serial port that appeared on the machine you connect LCD to.
+#Serial port that appeared on the machine you connect LCD to:
 serial: /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0
 ```
 
