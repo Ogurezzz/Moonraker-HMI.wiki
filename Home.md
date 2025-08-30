@@ -31,8 +31,8 @@ git clone https://github.com/Ogurezzz/Moonraker-HMI.git
 cd Moonraker-HMI
 ~/Moonraker-HMI/scripts/install.sh
 ```
-Follow instruction on the scree to install single or multiple instances.
-Script will install dependencies, compile binary and register as many daemons as you request. Usually you will nee only one service for one moonraker instance. Obviously you need separate LCD for each moonraker-hmi service instance.
+Follow instructions on the screen to install single or multiple instances.
+Script will install dependencies, compile binary and register as many daemons as you request. Usually you will need only one service for one moonraker instance. Obviously you need separate LCD for each moonraker-hmi service instance.
 
 
 Update
