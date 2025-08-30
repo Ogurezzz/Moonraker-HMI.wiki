@@ -1,7 +1,7 @@
 Hardware
 ---
 1. Stock Anycubic i3 Mega LCD
-2. CH340E based USB-UART adapter. It could be almost all USB-UART you prefer.
+2. CH340E based USB-UART adapter. It could be almost all USB-UART you prefer, but case STL designed for this one.
 ![USB-UART.png](https://github.com/Ogurezzz/Moonraker-HMI/blob/master/Pictures/USB-UART.png?raw=true)
 3. [Printed case](https://github.com/Ogurezzz/Moonraker-HMI/tree/master/STLs) and some screws
 
