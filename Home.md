@@ -44,8 +44,9 @@ make
 ```
 Restart service after update.
 
-Config file format description is same as [Klipper configuration reference](https://www.klipper3d.org/Config_Reference.html). So that it is possible to cut-and-paste it into a Moonraker-HMI config file.
+Config file format
 ---
+This description is same as [Klipper configuration reference](https://www.klipper3d.org/Config_Reference.html). So that it is possible to cut-and-paste it into a Moonraker-HMI config file.
 ```
 # The connection section is must set parameters for communication between
 # LCD and moonraker
