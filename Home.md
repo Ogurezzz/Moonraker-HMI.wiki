@@ -51,7 +51,7 @@ This description is same as [Klipper configuration reference](https://www.klippe
 # The connection section is must set parameters for communication between
 # LCD and moonraker
 [connection]
-hots:
+host:
 #	Your printers IP address
 serial:
 #	Path to LCD UART device
