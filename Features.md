@@ -15,6 +15,9 @@ Sow you status screen. Everything, except, time is same as stock anycubic i3 meg
 ### Menu->Setup->Speed
 Set fan speed: M106 S{VALUE}
 Set print speed: M220 S{VALUE}
+### Menu->Tools->Reset
+Unfortunately there is no feedback to serial port. The only thing this button do - is pull down LCD RST pin to GND.
+You can connect this pin by wire to your mainboard RST pin, but this is out of scope of moonraker-hmi.
 
 ### Menu->Tools->Home
 Home axes. By one or all.
@@ -34,7 +37,3 @@ Be sure you set this macroses in the klipper config.
 On print stop you will get stock print Done notification with print time.
 If you turn on heater from WEB-UI, LCD will set status Nozzle heating. As soon as Extruder temp reach Target temp - Nozzle Heating Done will be sent. Same for heatbed.
 Status `Print From SD Card` automatically set if printer state is `printitng`
-
-## TODO:
-### Menu->Tools->Reset
-Runs FIRMWARE_RESTART macro.
