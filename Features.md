@@ -12,6 +12,9 @@ Allows you to set target temperature for extruder and heatbed.
 Send M84 to the Printer to disable motors.
 ### Menu->Setup->Status
 Sow you status screen. Everything, except, time is same as stock anycubic i3 mega. Time value can be configured by [time] section in the config file. By default - print_time will be shown. I use time-left-slicer. For me it is most accurate.
+### Menu->Setup->Speed
+Set fan speed: M106 S{VALUE}
+Set print speed: M220 S{VALUE}
 
 ### Menu->Tools->Home
 Home axes. By one or all.
@@ -35,6 +38,3 @@ Status `Print From SD Card` automatically set if printer state is `printitng`
 ## TODO:
 ### Menu->Tools->Reset
 Runs FIRMWARE_RESTART macro.
-### Menu->Setup->Speed
-Set fan speed: M106 S{VALUE}
-Set print speed: M220 S{VALUE}
