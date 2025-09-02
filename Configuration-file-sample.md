@@ -5,7 +5,7 @@ This description is same as [Klipper configuration reference](https://www.klippe
 [connection]
 host: http://127.0.0.1:7125
 #	Your printers IP address
-serial: /dev/ttyUSB0
+serial: /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0
 #	Path to LCD UART device
 
 # The preheat section allows you to set custom temperatures for Menu->Tools->Preheat buttons
